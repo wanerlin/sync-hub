@@ -1,42 +1,39 @@
 {
-  "updated": "2026-12-10 10:08:33",
-  "total_alive": 28,
-  "ssr_compatible": 6,
+  "updated": "2026-12-11 02:04:11",
+  "total_alive": 18,
+  "ssr_compatible": 4,
   "regions": {
     "🇺🇸 美国": 5,
-    "🇮🇹 意大利": 4,
-    "🇩🇪 德国": 4,
-    "🇸🇬 新加坡": 3,
-    "🇯🇵 日本": 3,
-    "🇷🇺 俄罗斯": 2,
+    "🇮🇹 意大利": 3,
+    "🇯🇵 日本": 2,
+    "🇩🇪 德国": 2,
     "🇰🇷 韩国": 1,
-    "🇬🇧 英国": 1,
-    "🇪🇪 爱沙尼亚": 1,
-    "🇭🇰 香港": 1,
-    "🇫🇮 芬兰": 1,
-    "🌍 CY": 1,
-    "🇲🇾 马来西亚": 1
+    "🇸🇬 新加坡": 1,
+    "🌍 其他地区": 1,
+    "🇵🇱 波兰": 1,
+    "🌍 NE": 1,
+    "🇪🇪 爱沙尼亚": 1
   },
   "fastest": [
     {
-      "name": "新加坡 @ripaojiedian #1",
-      "delay": 221
+      "name": "日本 @ripaojiedian #1",
+      "delay": 278
     },
     {
-      "name": "韩国 @ripaojiedian #2",
-      "delay": 223
+      "name": "美国2 @ripaojiedian #2",
+      "delay": 317
     },
     {
       "name": "美国1 @ripaojiedian #3",
-      "delay": 353
+      "delay": 344
     },
     {
-      "name": "美国 @ripaojiedian #4",
+      "name": "美国3 @ripaojiedian #19 #4",
       "delay": 361
     },
     {
-      "name": "vless-2132538196 #22 #5",
-      "delay": 478
+      "name": "美国 @ripaojiedian #5",
+      "delay": 366
     }
   ]
 }

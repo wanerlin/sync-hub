@@ -1,40 +1,42 @@
 {
-  "updated": "2026-12-09 20:53:58",
-  "total_alive": 23,
-  "ssr_compatible": 9,
+  "updated": "2026-12-10 10:08:33",
+  "total_alive": 28,
+  "ssr_compatible": 6,
   "regions": {
-    "🇮🇹 意大利": 5,
-    "🇺🇸 美国": 4,
+    "🇺🇸 美国": 5,
+    "🇮🇹 意大利": 4,
+    "🇩🇪 德国": 4,
+    "🇸🇬 新加坡": 3,
     "🇯🇵 日本": 3,
-    "🇩🇪 德国": 3,
     "🇷🇺 俄罗斯": 2,
-    "🌍 其他地区": 1,
-    "🇸🇬 新加坡": 1,
+    "🇰🇷 韩国": 1,
+    "🇬🇧 英国": 1,
+    "🇪🇪 爱沙尼亚": 1,
     "🇭🇰 香港": 1,
-    "🌍 BY": 1,
     "🇫🇮 芬兰": 1,
-    "🌍 CY": 1
+    "🌍 CY": 1,
+    "🇲🇾 马来西亚": 1
   },
   "fastest": [
     {
-      "name": "美国3 @ripaojiedian #2 #1",
-      "delay": 346
+      "name": "新加坡 @ripaojiedian #1",
+      "delay": 221
     },
     {
-      "name": "vless-2131682627 #2",
-      "delay": 477
+      "name": "韩国 @ripaojiedian #2",
+      "delay": 223
     },
     {
-      "name": "vless-2133139844 #3",
-      "delay": 493
+      "name": "美国1 @ripaojiedian #3",
+      "delay": 353
     },
     {
-      "name": "新西兰+V2CROSS.COM #4",
-      "delay": 506
+      "name": "美国 @ripaojiedian #4",
+      "delay": 361
     },
     {
-      "name": "新西兰+V2CROSS.COM #5",
-      "delay": 542
+      "name": "vless-2132538196 #22 #5",
+      "delay": 478
     }
   ]
 }

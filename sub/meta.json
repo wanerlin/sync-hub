@@ -1,39 +1,40 @@
 {
-  "updated": "2026-12-11 02:04:11",
-  "total_alive": 18,
-  "ssr_compatible": 4,
+  "updated": "2026-12-11 16:31:13",
+  "total_alive": 23,
+  "ssr_compatible": 6,
   "regions": {
-    "🇺🇸 美国": 5,
-    "🇮🇹 意大利": 3,
-    "🇯🇵 日本": 2,
-    "🇩🇪 德国": 2,
-    "🇰🇷 韩国": 1,
+    "🇺🇸 美国": 6,
+    "🇮🇹 意大利": 5,
+    "🇯🇵 日本": 3,
+    "🌍 其他地区": 2,
     "🇸🇬 新加坡": 1,
-    "🌍 其他地区": 1,
-    "🇵🇱 波兰": 1,
+    "🇩🇪 德国": 1,
+    "🇳🇱 荷兰": 1,
+    "🇫🇮 芬兰": 1,
     "🌍 NE": 1,
-    "🇪🇪 爱沙尼亚": 1
+    "🇬🇧 英国": 1,
+    "🇸🇪 瑞典": 1
   },
   "fastest": [
     {
-      "name": "日本 @ripaojiedian #1",
-      "delay": 278
+      "name": "🇺🇸 www.v2nodes.com vless-US-1... #1 #1",
+      "delay": 332
     },
     {
-      "name": "美国2 @ripaojiedian #2",
-      "delay": 317
+      "name": "美国 @ripaojiedian #2",
+      "delay": 379
     },
     {
       "name": "美国1 @ripaojiedian #3",
-      "delay": 344
+      "delay": 442
     },
     {
-      "name": "美国3 @ripaojiedian #19 #4",
-      "delay": 361
+      "name": "🇮🇹 意大利 ITA #4",
+      "delay": 549
     },
     {
-      "name": "美国 @ripaojiedian #5",
-      "delay": 366
+      "name": "日本4 @ripaojiedian #5",
+      "delay": 677
     }
   ]
 }

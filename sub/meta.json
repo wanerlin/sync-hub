@@ -1,40 +1,41 @@
 {
-  "updated": "2026-12-11 16:31:13",
-  "total_alive": 23,
-  "ssr_compatible": 6,
+  "updated": "2026-12-12 06:02:37",
+  "total_alive": 27,
+  "ssr_compatible": 8,
   "regions": {
-    "🇺🇸 美国": 6,
-    "🇮🇹 意大利": 5,
+    "🇮🇹 意大利": 6,
+    "🌍 其他地区": 5,
+    "🇺🇸 美国": 4,
     "🇯🇵 日本": 3,
-    "🌍 其他地区": 2,
+    "🌍 NE": 2,
+    "🇸🇪 瑞典": 1,
     "🇸🇬 新加坡": 1,
-    "🇩🇪 德国": 1,
-    "🇳🇱 荷兰": 1,
+    "🇹🇷 土耳其": 1,
+    "🇷🇺 俄罗斯": 1,
     "🇫🇮 芬兰": 1,
-    "🌍 NE": 1,
     "🇬🇧 英国": 1,
-    "🇸🇪 瑞典": 1
+    "🇩🇪 德国": 1
   },
   "fastest": [
     {
-      "name": "🇺🇸 www.v2nodes.com vless-US-1... #1 #1",
-      "delay": 332
+      "name": "日本 @ripaojiedian #1",
+      "delay": 261
     },
     {
-      "name": "美国 @ripaojiedian #2",
-      "delay": 379
+      "name": "美国2 @ripaojiedian #2",
+      "delay": 327
     },
     {
       "name": "美国1 @ripaojiedian #3",
-      "delay": 442
+      "delay": 328
     },
     {
-      "name": "🇮🇹 意大利 ITA #4",
-      "delay": 549
+      "name": "美国3 @ripaojiedian #4",
+      "delay": 341
     },
     {
-      "name": "日本4 @ripaojiedian #5",
-      "delay": 677
+      "name": "美国 @ripaojiedian #5",
+      "delay": 353
     }
   ]
 }

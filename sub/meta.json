@@ -1,41 +1,42 @@
 {
-  "updated": "2026-12-12 06:02:37",
-  "total_alive": 27,
-  "ssr_compatible": 8,
+  "updated": "2026-12-13 00:22:29",
+  "total_alive": 30,
+  "ssr_compatible": 14,
   "regions": {
-    "🇮🇹 意大利": 6,
-    "🌍 其他地区": 5,
+    "🇮🇹 意大利": 7,
+    "🇨🇳 中国": 5,
     "🇺🇸 美国": 4,
-    "🇯🇵 日本": 3,
-    "🌍 NE": 2,
-    "🇸🇪 瑞典": 1,
+    "🌍 其他地区": 3,
+    "🇷🇺 俄罗斯": 2,
+    "🇯🇵 日本": 2,
+    "🇩🇪 德国": 1,
+    "🇪🇪 爱沙尼亚": 1,
     "🇸🇬 新加坡": 1,
-    "🇹🇷 土耳其": 1,
-    "🇷🇺 俄罗斯": 1,
-    "🇫🇮 芬兰": 1,
+    "🇳🇱 荷兰": 1,
+    "🇦🇺 澳大利亚": 1,
     "🇬🇧 英国": 1,
-    "🇩🇪 德国": 1
+    "🌍 CY": 1
   },
   "fastest": [
     {
-      "name": "日本 @ripaojiedian #1",
-      "delay": 261
+      "name": "🇮🇷 伊朗 IRN #1",
+      "delay": 813
     },
     {
-      "name": "美国2 @ripaojiedian #2",
-      "delay": 327
+      "name": "美国 @ripaojiedian #2",
+      "delay": 348
     },
     {
-      "name": "美国1 @ripaojiedian #3",
-      "delay": 328
+      "name": "美国2 @ripaojiedian #3",
+      "delay": 352
     },
     {
-      "name": "美国3 @ripaojiedian #4",
-      "delay": 341
+      "name": "美国1 @ripaojiedian #3 #4",
+      "delay": 403
     },
     {
-      "name": "美国 @ripaojiedian #5",
-      "delay": 353
+      "name": "JP - zhuhai.uk #5",
+      "delay": 498
     }
   ]
 }

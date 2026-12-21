@@ -1,37 +1,40 @@
 {
-  "updated": "2026-12-21 12:03:33",
+  "updated": "2026-12-22 00:04:29",
   "total_alive": 20,
-  "ssr_compatible": 6,
+  "ssr_compatible": 14,
   "regions": {
-    "🇯🇵 日本": 6,
-    "🇺🇸 美国": 4,
-    "🇩🇪 德国": 3,
-    "🇮🇹 意大利": 2,
-    "🇨🇳 中国": 2,
-    "🌍 其他地区": 1,
+    "🇩🇪 德国": 6,
+    "🇺🇸 美国": 5,
+    "🇳🇱 荷兰": 1,
+    "🇨🇳 中国": 1,
+    "🌍 HU": 1,
     "🇸🇪 瑞典": 1,
-    "🇨🇦 加拿大": 1
+    "🇬🇧 英国": 1,
+    "🌍 RS": 1,
+    "🇨🇦 加拿大": 1,
+    "🇮🇹 意大利": 1,
+    "🇿🇦 南非": 1
   },
   "fastest": [
     {
-      "name": "日本3 @ripaojiedian #55 #1",
-      "delay": 265
+      "name": "美国 @ripaojiedian #2 #4 #1",
+      "delay": 325
     },
     {
-      "name": "美国3 @ripaojiedian #18 #2",
-      "delay": 295
+      "name": "🇳🇱 荷兰 NLD #2",
+      "delay": 408
     },
     {
-      "name": "美国1 @ripaojiedian #2 #64 #3 #3",
-      "delay": 336
+      "name": "CN - zhuhai.uk #3",
+      "delay": 443
     },
     {
-      "name": "美国 @ripaojiedian #2 #4",
-      "delay": 365
+      "name": "🇭🇺 匈牙利 HUN #4",
+      "delay": 483
     },
     {
-      "name": "🇮🇹IT-202.50.253.81-0173 #14 #28 #33 #5",
-      "delay": 524
+      "name": "🇩🇪 德国 DEU #12 #5",
+      "delay": 515
     }
   ]
 }

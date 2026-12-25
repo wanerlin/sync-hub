@@ -21,212 +21,17 @@ dns:
     geoip: true
     geoip-code: CN
 proxies:
-- name: '4Jadi-27518b834b #1'
-  type: trojan
-  server: hk3.wuotanz.xyz
-  port: 443
-  password: 9fee1c7e-4392-4ae2-8366-32b113b80c8b
-  sni: hk3.wuotanz.xyz
-  tls: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: hk3.wuotanz.xyz
-- name: 'CN - zhuhai.uk #3 #2'
+- name: 'CN - zhuhai.uk #1'
+  type: vmess
   server: 120.48.133.162
   port: 10086
-  type: vmess
-  uuid: fde10e39-48bb-4dcf-b3ba-71d711323a54
+  uuid: 6ff08aee-7083-4ba1-a454-4555cde8dc18
   alterId: 0
   cipher: auto
-  udp: true
-  tls: false
   network: ws
   ws-opts:
     path: /
-- name: '美国3 @ripaojiedian #18 #2 #19 #3'
-  type: vless
-  server: 172.235.32.253
-  port: 443
-  uuid: 62fe4c8e-2620-478c-9c39-3d4e12848ff4
-  tls: true
-  network: ws
-  servername: itunes.apple.com
-  reality-opts:
-    public-key: r__vI0YVD9j6Fttsb4aZ0TwvUggV493v6GILKXWIZwA
-    short-id: ac184496
-  client-fingerprint: chrome
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-  packet-encoding: xudp
-- name: '美国2 @ripaojiedian #4'
-  type: vless
-  server: 172.236.241.130
-  port: 443
-  uuid: 21117a67-21c2-4e2a-ba8f-bc49e23b0ae8
-  tls: true
-  network: ws
-  servername: itunes.apple.com
-  reality-opts:
-    public-key: ibi0jOH5SfYhh7ycxdBrqq5oN4ajN3-dNiHKWC2VYWs
-    short-id: 51ecfe9e
-  client-fingerprint: chrome
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-  packet-encoding: xudp
-- name: '美国 @ripaojiedian #5'
-  type: vless
-  server: 172.235.51.71
-  port: 443
-  uuid: 3c17ead6-201a-4fba-8246-6327b911a1be
-  tls: true
-  network: ws
-  servername: itunes.apple.com
-  reality-opts:
-    public-key: rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8
-    short-id: 4bf84b30
-  client-fingerprint: chrome
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-  packet-encoding: xudp
-- name: '伊朗+V2CROSS.COM #6'
-  type: vless
-  server: 5.161.18.186
-  port: 443
-  uuid: 3c86ce8d-764e-4268-8271-2b6315919a4c
-  tls: true
-  network: raw
-  servername: www.ya.ru
-  reality-opts:
-    public-key: TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M
-    short-id: 82ac653a007b1ae8
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  packet-encoding: xudp
-- name: '美国+V2CROSS.COM #7'
-  type: vless
-  server: 170.62.194.102
-  port: 443
-  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-  tls: true
-  network: tcp
-  servername: anytype.io
-  reality-opts:
-    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-    short-id: eb3f70d5c2adb308
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-- name: '🇩🇪 德国 DEU 13 #8'
-  type: vmess
-  server: 151.242.31.105
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-- name: '🇮🇹 意大利 ITA 5 #9'
-  type: vmess
-  server: 202.50.253.69
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-- name: '日本5 @ripaojiedian #10'
-  type: vless
-  server: 139.162.91.209
-  port: 443
-  uuid: 3bab6a50-6e9e-49b7-b3cb-35a8b698c99e
-  tls: true
-  network: ws
-  servername: itunes.apple.com
-  reality-opts:
-    public-key: BGiNsUy2Ie9RV9oeisDR6dccAOXrUJuXK-9FfN4zI0c
-    short-id: 83fcd6d1
-  client-fingerprint: chrome
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-  packet-encoding: xudp
-- name: '日本 @ripaojiedian #11'
-  type: vless
-  server: 139.162.91.235
-  port: 443
-  uuid: df11261b-e25e-4dd5-8f41-752e00d53f00
-  tls: true
-  network: ws
-  servername: itunes.apple.com
-  reality-opts:
-    public-key: HiRJjG4A3cKRjmd2bfWtnU0Z32DzWxsytqFc88pCsDQ
-    short-id: 04bc2d25
-  client-fingerprint: chrome
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-  packet-encoding: xudp
-- name: '日本4 @ripaojiedian #12'
-  type: vless
-  server: 172.105.197.24
-  port: 443
-  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
-  tls: true
-  network: ws
-  servername: itunes.apple.com
-  reality-opts:
-    public-key: EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms
-    short-id: 772bef67
-  client-fingerprint: chrome
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-  packet-encoding: xudp
-- name: '美国1 @ripaojiedian #13'
-  type: vless
-  server: 172.233.129.172
-  port: 443
-  uuid: 40a4b915-5e6f-4316-9bb1-e899f30608e3
-  tls: true
-  network: ws
-  servername: itunes.apple.com
-  reality-opts:
-    public-key: LWfC_chpo4uDtzJ9VVnuTcf6zTzWKx-LCJAE2Ltl7h4
-    short-id: 5818adc3
-  client-fingerprint: chrome
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-  packet-encoding: xudp
-- name: '日本3 @ripaojiedian #14'
-  type: vless
-  server: 139.162.91.182
-  port: 443
-  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
-  tls: true
-  network: ws
-  servername: itunes.apple.com
-  reality-opts:
-    public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
-    short-id: db1a5f5e
-  client-fingerprint: chrome
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-  packet-encoding: xudp
-- name: '日本2 @ripaojiedian #15'
+- name: '日本2 @ripaojiedian #15 #2'
   type: vless
   server: 139.162.91.137
   port: 443
@@ -243,130 +48,362 @@ proxies:
     headers:
       Host: itunes.apple.com
   packet-encoding: xudp
-- name: '欧盟+V2CROSS.COM #16'
+- name: '🇩🇪 德国 DEU #3'
+  type: ss
+  server: 82.153.62.145
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '美国1 @ripaojiedian #13 #4'
   type: vless
-  server: 45.88.183.55
+  server: 172.233.129.172
   port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  uuid: 40a4b915-5e6f-4316-9bb1-e899f30608e3
+  tls: true
+  network: ws
+  servername: itunes.apple.com
+  reality-opts:
+    public-key: LWfC_chpo4uDtzJ9VVnuTcf6zTzWKx-LCJAE2Ltl7h4
+    short-id: 5818adc3
+  client-fingerprint: chrome
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+  packet-encoding: xudp
+- name: '日本3 @ripaojiedian #14 #5'
+  type: vless
+  server: 139.162.91.182
+  port: 443
+  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
+  tls: true
+  network: ws
+  servername: itunes.apple.com
+  reality-opts:
+    public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
+    short-id: db1a5f5e
+  client-fingerprint: chrome
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+  packet-encoding: xudp
+- name: '🇧🇷 巴西 BRA #3 #6'
+  type: ss
+  server: 151.244.213.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '伊朗+V2CROSS.COM #7'
+  type: ss
+  server: 151.244.213.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇧🇷 巴西 BRA #8'
+  type: vmess
+  server: 151.244.213.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+- name: '🇮🇹 意大利 ITA 5 #9 #9'
+  type: vmess
+  server: 202.50.253.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+- name: '🇧🇷 巴西 BRA 2 #10'
+  type: vmess
+  server: 151.244.213.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+- name: '伊朗+V2CROSS.COM #11'
+  type: ss
+  server: 151.244.213.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇧🇷 巴西 BRA #12'
+  type: vmess
+  server: 151.244.213.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+- name: '美国 @ripaojiedian #13'
+  type: vless
+  server: 172.235.51.71
+  port: 443
+  uuid: 3c17ead6-201a-4fba-8246-6327b911a1be
+  tls: true
+  network: ws
+  servername: itunes.apple.com
+  reality-opts:
+    public-key: rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8
+    short-id: 4bf84b30
+  client-fingerprint: chrome
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+  packet-encoding: xudp
+- name: '🇺🇸 美国 USA #14'
+  type: vless
+  server: 188.208.48.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   tls: true
   network: tcp
-  servername: bdc5a0t.lt3.h1clayd.click
+  servername: cloudflare.com
   reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: 0b7a02ad3ef5b4e3
-  client-fingerprint: firefox
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
+  client-fingerprint: random
+- name: 'JP - zhuhai.uk 05 #15'
+  type: vless
+  server: www.visa.com.hk
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: '美国 加州 #16'
+  type: vmess
+  server: 64.204.147.161
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+- name: '🇩🇪 德国 DEU #17'
+  type: ss
+  server: 8.209.110.41
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: '🇩🇪 德国 DEU #18'
+  type: vmess
+  server: 64.204.147.251
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+- name: '4Mohsen-bc993e076b #19'
+  type: vless
+  server: jp10.mtf.llc
+  port: 443
+  uuid: 8d351be1-e2af-4d0d-84d2-0238b5c3382b
+  tls: true
+  network: tcp
+  servername: www.softbank.jp
+  reality-opts:
+    public-key: xQ7dFzeZdkQcWLK9OOB-ukBxAyC188NknK2-V2aM0Ag
+    short-id: 0d05a12379880183
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+- name: '🇧🇷 巴西 BRA #20'
+  type: vless
+  server: 151.244.213.43
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
+  client-fingerprint: random
+- name: '🇧🇷 巴西 BRA #21'
+  type: vmess
+  server: 151.244.213.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 'vless-2181972852 #22'
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 45.43.192.61
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: '美国+V2CROSS.COM #23'
+  type: ss
+  server: 216.106.176.112
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 proxy-groups:
 - name: 🚀 节点选择
   type: select
   proxies:
   - ♻️ 自动选择
   - 🔯 故障转移
+  - 🌍 其他地区
   - 🇺🇸 美国
-  - 🇯🇵 日本
   - 🇩🇪 德国
-  - 🇭🇰 香港
+  - 🇧🇷 巴西
+  - 🇯🇵 日本
   - 🇨🇳 中国
   - 🇮🇹 意大利
-  - 🇦🇹 奥地利
+  - 🇨🇦 加拿大
   - DIRECT
 - name: ♻️ 自动选择
   type: url-test
   proxies:
-  - '4Jadi-27518b834b #1'
-  - 'CN - zhuhai.uk #3 #2'
-  - '美国3 @ripaojiedian #18 #2 #19 #3'
-  - '美国2 @ripaojiedian #4'
-  - '美国 @ripaojiedian #5'
-  - '伊朗+V2CROSS.COM #6'
-  - '美国+V2CROSS.COM #7'
-  - '🇩🇪 德国 DEU 13 #8'
-  - '🇮🇹 意大利 ITA 5 #9'
-  - '日本5 @ripaojiedian #10'
-  - '日本 @ripaojiedian #11'
-  - '日本4 @ripaojiedian #12'
-  - '美国1 @ripaojiedian #13'
-  - '日本3 @ripaojiedian #14'
-  - '日本2 @ripaojiedian #15'
-  - '欧盟+V2CROSS.COM #16'
+  - 'CN - zhuhai.uk #1'
+  - '日本2 @ripaojiedian #15 #2'
+  - '🇩🇪 德国 DEU #3'
+  - '美国1 @ripaojiedian #13 #4'
+  - '日本3 @ripaojiedian #14 #5'
+  - '🇧🇷 巴西 BRA #3 #6'
+  - '伊朗+V2CROSS.COM #7'
+  - '🇧🇷 巴西 BRA #8'
+  - '🇮🇹 意大利 ITA 5 #9 #9'
+  - '🇧🇷 巴西 BRA 2 #10'
+  - '伊朗+V2CROSS.COM #11'
+  - '🇧🇷 巴西 BRA #12'
+  - '美国 @ripaojiedian #13'
+  - '🇺🇸 美国 USA #14'
+  - 'JP - zhuhai.uk 05 #15'
+  - '美国 加州 #16'
+  - '🇩🇪 德国 DEU #17'
+  - '🇩🇪 德国 DEU #18'
+  - '4Mohsen-bc993e076b #19'
+  - '🇧🇷 巴西 BRA #20'
+  - '🇧🇷 巴西 BRA #21'
+  - 'vless-2181972852 #22'
+  - '美国+V2CROSS.COM #23'
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 80
 - name: 🔯 故障转移
   type: fallback
   proxies:
-  - '4Jadi-27518b834b #1'
-  - 'CN - zhuhai.uk #3 #2'
-  - '美国3 @ripaojiedian #18 #2 #19 #3'
-  - '美国2 @ripaojiedian #4'
-  - '美国 @ripaojiedian #5'
-  - '伊朗+V2CROSS.COM #6'
-  - '美国+V2CROSS.COM #7'
-  - '🇩🇪 德国 DEU 13 #8'
-  - '🇮🇹 意大利 ITA 5 #9'
-  - '日本5 @ripaojiedian #10'
-  - '日本 @ripaojiedian #11'
-  - '日本4 @ripaojiedian #12'
-  - '美国1 @ripaojiedian #13'
-  - '日本3 @ripaojiedian #14'
-  - '日本2 @ripaojiedian #15'
-  - '欧盟+V2CROSS.COM #16'
+  - 'CN - zhuhai.uk #1'
+  - '日本2 @ripaojiedian #15 #2'
+  - '🇩🇪 德国 DEU #3'
+  - '美国1 @ripaojiedian #13 #4'
+  - '日本3 @ripaojiedian #14 #5'
+  - '🇧🇷 巴西 BRA #3 #6'
+  - '伊朗+V2CROSS.COM #7'
+  - '🇧🇷 巴西 BRA #8'
+  - '🇮🇹 意大利 ITA 5 #9 #9'
+  - '🇧🇷 巴西 BRA 2 #10'
+  - '伊朗+V2CROSS.COM #11'
+  - '🇧🇷 巴西 BRA #12'
+  - '美国 @ripaojiedian #13'
+  - '🇺🇸 美国 USA #14'
+  - 'JP - zhuhai.uk 05 #15'
+  - '美国 加州 #16'
+  - '🇩🇪 德国 DEU #17'
+  - '🇩🇪 德国 DEU #18'
+  - '4Mohsen-bc993e076b #19'
+  - '🇧🇷 巴西 BRA #20'
+  - '🇧🇷 巴西 BRA #21'
+  - 'vless-2181972852 #22'
+  - '美国+V2CROSS.COM #23'
   url: http://www.gstatic.com/generate_204
   interval: 300
-- name: 🇺🇸 美国
+- name: 🌍 其他地区
   type: url-test
   proxies:
-  - '美国3 @ripaojiedian #18 #2 #19 #3'
-  - '美国2 @ripaojiedian #4'
-  - '美国 @ripaojiedian #5'
-  - '伊朗+V2CROSS.COM #6'
-  - '美国1 @ripaojiedian #13'
+  - '🇧🇷 巴西 BRA #3 #6'
+  - '🇧🇷 巴西 BRA 2 #10'
+  - '🇧🇷 巴西 BRA #12'
+  - '4Mohsen-bc993e076b #19'
+  - '🇧🇷 巴西 BRA #20'
+  - '🇧🇷 巴西 BRA #21'
+  - 'vless-2181972852 #22'
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 80
-- name: 🇯🇵 日本
+- name: 🇺🇸 美国
   type: url-test
   proxies:
-  - '日本5 @ripaojiedian #10'
-  - '日本 @ripaojiedian #11'
-  - '日本4 @ripaojiedian #12'
-  - '日本3 @ripaojiedian #14'
-  - '日本2 @ripaojiedian #15'
+  - '美国1 @ripaojiedian #13 #4'
+  - '美国 @ripaojiedian #13'
+  - '🇺🇸 美国 USA #14'
+  - '美国 加州 #16'
+  - '美国+V2CROSS.COM #23'
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 80
 - name: 🇩🇪 德国
   type: url-test
   proxies:
-  - '美国+V2CROSS.COM #7'
-  - '🇩🇪 德国 DEU 13 #8'
+  - '🇩🇪 德国 DEU #3'
+  - '🇩🇪 德国 DEU #17'
+  - '🇩🇪 德国 DEU #18'
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 80
-- name: 🇭🇰 香港
+- name: 🇧🇷 巴西
   type: url-test
   proxies:
-  - '4Jadi-27518b834b #1'
+  - '伊朗+V2CROSS.COM #7'
+  - '🇧🇷 巴西 BRA #8'
+  - '伊朗+V2CROSS.COM #11'
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 80
+- name: 🇯🇵 日本
+  type: url-test
+  proxies:
+  - '日本2 @ripaojiedian #15 #2'
+  - '日本3 @ripaojiedian #14 #5'
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 80
 - name: 🇨🇳 中国
   type: url-test
   proxies:
-  - 'CN - zhuhai.uk #3 #2'
+  - 'CN - zhuhai.uk #1'
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 80
 - name: 🇮🇹 意大利
   type: url-test
   proxies:
-  - '🇮🇹 意大利 ITA 5 #9'
+  - '🇮🇹 意大利 ITA 5 #9 #9'
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 80
-- name: 🇦🇹 奥地利
+- name: 🇨🇦 加拿大
   type: url-test
   proxies:
-  - '欧盟+V2CROSS.COM #16'
+  - 'JP - zhuhai.uk 05 #15'
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 80

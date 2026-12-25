@@ -1,36 +1,37 @@
 {
-  "updated": "2026-12-24 12:10:34",
-  "total_alive": 16,
-  "ssr_compatible": 4,
+  "updated": "2026-12-26 00:08:19",
+  "total_alive": 23,
+  "ssr_compatible": 14,
   "regions": {
+    "🌍 其他地区": 7,
     "🇺🇸 美国": 5,
-    "🇯🇵 日本": 5,
-    "🇩🇪 德国": 2,
-    "🇭🇰 香港": 1,
+    "🇩🇪 德国": 3,
+    "🇧🇷 巴西": 3,
+    "🇯🇵 日本": 2,
     "🇨🇳 中国": 1,
     "🇮🇹 意大利": 1,
-    "🇦🇹 奥地利": 1
+    "🇨🇦 加拿大": 1
   },
   "fastest": [
     {
-      "name": "4Jadi-27518b834b #1",
-      "delay": 86
+      "name": "CN - zhuhai.uk #1",
+      "delay": 166
     },
     {
-      "name": "CN - zhuhai.uk #3 #2",
-      "delay": 280
+      "name": "日本2 @ripaojiedian #15 #2",
+      "delay": 390
     },
     {
-      "name": "美国3 @ripaojiedian #18 #2 #19 #3",
-      "delay": 294
+      "name": "🇩🇪 德国 DEU #3",
+      "delay": 499
     },
     {
-      "name": "美国2 @ripaojiedian #4",
-      "delay": 329
+      "name": "美国1 @ripaojiedian #13 #4",
+      "delay": 549
     },
     {
-      "name": "美国 @ripaojiedian #5",
-      "delay": 388
+      "name": "日本3 @ripaojiedian #14 #5",
+      "delay": 618
     }
   ]
 }

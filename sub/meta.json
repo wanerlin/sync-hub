@@ -1,37 +1,41 @@
 {
-  "updated": "2026-12-26 00:08:19",
-  "total_alive": 23,
-  "ssr_compatible": 14,
+  "updated": "2026-12-27 00:27:43",
+  "total_alive": 27,
+  "ssr_compatible": 17,
   "regions": {
-    "🌍 其他地区": 7,
-    "🇺🇸 美国": 5,
-    "🇩🇪 德国": 3,
+    "🇺🇸 美国": 4,
+    "🌍 其他地区": 4,
+    "🇩🇪 德国": 4,
     "🇧🇷 巴西": 3,
-    "🇯🇵 日本": 2,
+    "🇭🇰 香港": 3,
+    "🇯🇵 日本": 3,
+    "🇬🇧 英国": 1,
     "🇨🇳 中国": 1,
+    "🇸🇬 新加坡": 1,
+    "🇷🇺 俄罗斯": 1,
     "🇮🇹 意大利": 1,
-    "🇨🇦 加拿大": 1
+    "🌍 NE": 1
   },
   "fastest": [
     {
-      "name": "CN - zhuhai.uk #1",
-      "delay": 166
+      "name": "🇩🇪 德国 DEU 17 #1",
+      "delay": 375
     },
     {
-      "name": "日本2 @ripaojiedian #15 #2",
+      "name": "CN - zhuhai.uk #1 #2",
       "delay": 390
     },
     {
-      "name": "🇩🇪 德国 DEU #3",
-      "delay": 499
+      "name": "美国 @ripaojiedian #3",
+      "delay": 541
     },
     {
-      "name": "美国1 @ripaojiedian #13 #4",
-      "delay": 549
+      "name": "DE TROJAN-01 free-nodes #4",
+      "delay": 580
     },
     {
-      "name": "日本3 @ripaojiedian #14 #5",
-      "delay": 618
+      "name": "伊朗+V2CROSS.COM #11 #5",
+      "delay": 683
     }
   ]
 }

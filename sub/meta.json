@@ -1,41 +1,45 @@
 {
-  "updated": "2026-12-27 00:27:43",
-  "total_alive": 27,
-  "ssr_compatible": 17,
+  "updated": "2026-12-28 00:05:30",
+  "total_alive": 32,
+  "ssr_compatible": 21,
   "regions": {
-    "🇺🇸 美国": 4,
-    "🌍 其他地区": 4,
-    "🇩🇪 德国": 4,
-    "🇧🇷 巴西": 3,
+    "🌍 其他地区": 5,
+    "🇩🇪 德国": 5,
+    "🇧🇷 巴西": 5,
+    "🇺🇸 美国": 3,
     "🇭🇰 香港": 3,
-    "🇯🇵 日本": 3,
-    "🇬🇧 英国": 1,
     "🇨🇳 中国": 1,
-    "🇸🇬 新加坡": 1,
-    "🇷🇺 俄罗斯": 1,
+    "🇬🇧 英国": 1,
+    "🇨🇭 瑞士": 1,
+    "🇲🇽 墨西哥": 1,
+    "🇯🇵 日本": 1,
     "🇮🇹 意大利": 1,
+    "🇫🇮 芬兰": 1,
+    "🇷🇺 俄罗斯": 1,
+    "🇮🇱 以色列": 1,
+    "🌍 NG": 1,
     "🌍 NE": 1
   },
   "fastest": [
     {
-      "name": "🇩🇪 德国 DEU 17 #1",
-      "delay": 375
+      "name": "CN - zhuhai.uk #1 #2 #1",
+      "delay": 171
     },
     {
-      "name": "CN - zhuhai.uk #1 #2",
-      "delay": 390
+      "name": "trojan-1900273765 #2",
+      "delay": 225
     },
     {
-      "name": "美国 @ripaojiedian #3",
-      "delay": 541
+      "name": "美国 @ripaojiedian #3 #3",
+      "delay": 339
     },
     {
-      "name": "DE TROJAN-01 free-nodes #4",
-      "delay": 580
+      "name": "🇩🇪 德国 DEU #3 #19 #4",
+      "delay": 425
     },
     {
-      "name": "伊朗+V2CROSS.COM #11 #5",
-      "delay": 683
+      "name": "🇩🇪 德国 DEU 17 #1 #5",
+      "delay": 457
     }
   ]
 }

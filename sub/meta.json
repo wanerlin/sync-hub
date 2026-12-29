@@ -1,39 +1,36 @@
 {
-  "updated": "2026-12-28 12:12:16",
+  "updated": "2026-12-29 12:11:37",
   "total_alive": 19,
   "ssr_compatible": 3,
   "regions": {
-    "🇯🇵 日本": 6,
-    "🇺🇸 美国": 4,
-    "🇩🇪 德国": 2,
+    "🇯🇵 日本": 7,
+    "🇺🇸 美国": 5,
+    "🌍 其他地区": 2,
+    "🇸🇬 新加坡": 2,
     "🇨🇳 中国": 1,
-    "🌍 其他地区": 1,
-    "🇹🇼 台湾": 1,
-    "🇪🇸 西班牙": 1,
-    "🇨🇭 瑞士": 1,
-    "🌍 NE": 1,
-    "🇮🇱 以色列": 1
+    "🇭🇰 香港": 1,
+    "🇩🇪 德国": 1
   },
   "fastest": [
     {
-      "name": "未知42 #1",
-      "delay": 199
+      "name": "日本4 @ripaojiedian #1",
+      "delay": 327
     },
     {
-      "name": "香港 @ripaojiedian #2",
-      "delay": 291
+      "name": "美国3 @ripaojiedian #2",
+      "delay": 340
     },
     {
-      "name": "美国1 @ripaojiedian #3",
-      "delay": 363
+      "name": "美国2 @ripaojiedian #3",
+      "delay": 341
     },
     {
-      "name": "美国2 @ripaojiedian #4",
-      "delay": 546
+      "name": "CN - zhuhai.uk #4",
+      "delay": 443
     },
     {
-      "name": "trojan-1900273765 #2 #5",
-      "delay": 605
+      "name": "美国 @ripaojiedian #5",
+      "delay": 534
     }
   ]
 }
